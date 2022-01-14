@@ -1,6 +1,4 @@
 * [`CallRequest(String token, String destination, CallEventListener callEventListener)`](#constructor)
-\
-\
 * [`String token`](#token)
 * [`String destination`](#destination)
 * [`CallEventListener callEventListener`](#callEventListener)

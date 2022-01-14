@@ -1,6 +1,4 @@
 * [`VideoOptions(cameraOrientation: CameraOrientation cameraOrientation)`](#constructor)
-\
-\
 * [`CameraOrientation cameraOrientation`](#cameraOrientation)
 \
 \

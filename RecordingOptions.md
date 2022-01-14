@@ -1,6 +1,4 @@
 * [`RecordingOptions(audio: bool audio, video: bool video)`](#constructor)
-\
-\
 * [`bool audio`](#audio)
 * [`bool video`](#video)
 \

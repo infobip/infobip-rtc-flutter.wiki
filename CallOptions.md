@@ -1,6 +1,4 @@
 * [`CallOptions(video: bool video, recordingOptions: RecordingOptions recordingOptions, videoOptions: VideoOptions videoOptions, customData: Map<String, String> customData)`](#constructor)
-\
-\
 * [`bool video`](#video)
 * [`RecordingOptions recordingOptions`](#recordingOptions)
 * [`VideoOptions videoOptions`](#videoOptions)

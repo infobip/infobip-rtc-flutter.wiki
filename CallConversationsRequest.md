@@ -1,6 +1,4 @@
 * [`CallConversationsRequest(String token, CallEventListener callEventListener)`](#constructor)
-\
-\
 * [`String token`](#token)
 * [`CallEventListener callEventListener`](#callEventListener)
 \

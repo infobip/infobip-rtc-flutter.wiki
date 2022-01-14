@@ -1,8 +1,6 @@
 # `extends` [`StatefulWidget`](https://api.flutter.dev/flutter/widgets/StatefulWidget-class.html)
 
 * [`InfobipRTCVideoView(String streamId)`](#constructor)
-\
-\
 * [`String streamId`](#streamId)
 \
 \

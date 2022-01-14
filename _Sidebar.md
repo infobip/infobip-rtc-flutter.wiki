@@ -10,6 +10,8 @@
 - [InfobipRTC](InfobipRTC)
 - [Call](Call)
 - [OutgoingCall](OutgoingCall)
+- [CallRequest](CallRequest)
+- [CallConversationsRequest](CallConversationsRequest)
 - [CallOptions](CallOptions)
 - [RecordingOptions](RecordingOptions)
 - [VideoOptions](VideoOptions)
